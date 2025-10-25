@@ -1,0 +1,2 @@
+# Algorithms_TreeSort_BSTvsRBT
+A C++ implementation comparing Binary-Search Tree (BST) Sort and Red-Black Tree (RBT) Sort. Both algorithms insert integers into tree structures to sort them through an in-order traversal. This project measures runtime performance, duplicate handling, and balancing behavior across random, sorted, and reverse-sorted datasets. Built on professor-provided scaffolding from my M.S. in Computer Science program.
